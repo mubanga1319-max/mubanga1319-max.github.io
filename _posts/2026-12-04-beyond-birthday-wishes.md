@@ -119,6 +119,14 @@ The present represents what we choose to do with that inheritance.
 
 The future represents what others will receive because we lived.
 
+<figure class="bridge-figure">
+<ol class="bridge" aria-label="Three generations: what was entrusted, what we do with it, what we leave behind">
+  <li class="past"><span class="who">Our ancestors · the past</span><span class="q">What was entrusted to us?</span><span class="a">Knowledge, identity, values, land, relationships and experiences.</span></li>
+  <li class="now"><span class="who">The living · the present</span><span class="q">What are we doing with it?</span><span class="a">Preserving, questioning, developing, correcting and contributing.</span></li>
+  <li class="next"><span class="who">Future generations · the future</span><span class="q">What will we leave behind?</span><span class="a">A better foundation, greater knowledge and opportunities for those yet to come.</span></li>
+</ol>
+</figure>
+
 We are therefore **beneficiaries of the past, custodians of the present and contributors to the future.**
 
 This perspective gives human existence a different dimension. It challenges us to look beyond personal success and recognise that our lives can have significance beyond our immediate circumstances.

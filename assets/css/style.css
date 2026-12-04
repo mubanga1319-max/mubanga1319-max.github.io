@@ -117,3 +117,17 @@ footer{margin-top:44px;font-size:.82rem;color:var(--muted)}
 .paper p{font-size:.95rem;color:var(--muted)}
 .paper p:last-child{margin-top:auto;padding-top:6px}
 .callout.access ol{margin:0;padding-left:1.3rem;display:flex;flex-direction:column;gap:6px}
+
+/* Generations bridge graphic (used in posts) */
+.bridge,.prose .bridge{margin:8px 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:0}
+.bridge li{position:relative;background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
+.bridge li + li{margin-top:34px}
+.bridge li + li::before{content:"";position:absolute;left:50%;top:-30px;width:2px;height:22px;background:var(--rule);transform:translateX(-50%)}
+.bridge li + li::after{content:"";position:absolute;left:50%;top:-10px;border:6px solid transparent;border-top-color:var(--muted);transform:translateX(-50%)}
+.bridge .who{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.bridge .q{font-family:var(--serif);font-weight:700;font-size:1.2rem;line-height:1.25}
+.bridge .a{color:var(--muted);font-size:.98rem}
+.bridge .past{--c:var(--earth)}
+.bridge .now{--c:var(--rain);background:var(--rain-soft)}
+.bridge .next{--c:var(--ink)}
+.bridge-figure{margin:0}
