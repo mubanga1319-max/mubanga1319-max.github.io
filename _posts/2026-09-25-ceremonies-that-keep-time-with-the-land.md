@@ -7,6 +7,11 @@ date: 2026-09-25 09:00:00 +0200
 ---
 Zambia's traditional ceremonies are usually presented as tourism events or moments of cultural pride. Both are true. But read closely, four of them are also something else: living archives of how our peoples learned to live with water, harvest and land.
 
+<figure class="post-photo">
+  <img src="{{ '/assets/images/dance-and-drums.jpg' | relative_url }}" alt="Dancers in traditional dress perform on a raised sand arena while drummers play and a large crowd in colourful chitenge watches" width="1600" height="1200" loading="lazy">
+  <figcaption>Drum, dance and a gathered community: ceremony is knowledge performed in public.</figcaption>
+</figure>
+
 ## Kuomboka: governing with the flood
 
 Kuomboka means "to get out of the water". At the end of the rains, as the Zambezi floods the Barotse plain, the Litunga of the Lozi moves from Lealui on the floodplain to Limulunga on higher ground. The date is not fixed by calendar. It follows the water. Authority does not fight the flood; it moves with it.
@@ -29,6 +34,12 @@ Mutomboko, the victory dance of the Lunda of Mwata Kazembe at Mwansabombwe, is f
 - Timing set by nature rather than by the calendar.
 - Gratitude before consumption.
 - Memory made public, taught to every generation.
+
+<figure class="post-photo pair">
+  <img src="{{ '/assets/images/drum-full.jpg' | relative_url }}" alt="A traditional drum with a hide head, laced down its sides with twisted hide cords, standing on grass" width="900" height="1200" loading="lazy">
+  <img src="{{ '/assets/images/drum-hide-closeup.jpg' | relative_url }}" alt="Close-up of the drum's hide head and twisted lacing" width="900" height="1200" loading="lazy">
+  <figcaption>A hand-made hide drum. The knowledge lives in the making as well as the playing.</figcaption>
+</figure>
 
 > Africa does not need saving. It needs remembering.
 

@@ -135,3 +135,11 @@ footer{margin-top:44px;font-size:.82rem;color:var(--muted)}
 .purpose-intro{grid-template-columns:1fr 1fr;align-items:center}
 .purpose-sub{font-size:1.1rem;margin-top:6px}
 @media (max-width:760px){.purpose-intro{grid-template-columns:1fr}}
+/* Photos inside posts */
+.post-photo{margin:4px 0;display:flex;flex-direction:column;gap:8px}
+.post-photo img{display:block;width:100%;height:auto;border-radius:8px}
+.post-photo figcaption{font-size:.86rem;color:var(--muted)}
+.post-photo.portrait img{max-width:340px;margin-inline:auto}
+.post-photo.portrait figcaption{text-align:center}
+.post-photo.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.post-photo.pair figcaption{grid-column:1/-1}

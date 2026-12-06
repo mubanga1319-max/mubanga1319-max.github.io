@@ -111,6 +111,11 @@ Perhaps the greatest way to honour those who came before us is not merely to rem
 
 ## We are a bridge between generations
 
+<figure class="post-photo portrait">
+  <img src="{{ '/assets/images/generations-in-the-field.jpg' | relative_url }}" alt="An older woman in a headwrap and a young girl sit back to back on the ground in a grassy field, each leaning on the other" width="552" height="972" loading="lazy">
+  <figcaption>Back to back: one generation leaning on another.</figcaption>
+</figure>
+
 Our existence connects three dimensions of time.
 
 The past represents what was entrusted to us.
