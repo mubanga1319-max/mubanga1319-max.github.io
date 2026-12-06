@@ -131,5 +131,7 @@ footer{margin-top:44px;font-size:.82rem;color:var(--muted)}
 .bridge .now{--c:var(--rain);background:var(--rain-soft)}
 .bridge .next{--c:var(--ink)}
 .bridge-figure{margin:0}
-.purpose-lede{max-width:44rem;font-family:var(--serif);font-size:1.2rem;line-height:1.5}
+.purpose-lede{max-width:44rem;font-family:var(--serif);font-size:1.15rem;line-height:1.5}
+.purpose-intro{grid-template-columns:1fr 1fr;align-items:center}
 .purpose-sub{font-size:1.1rem;margin-top:6px}
+@media (max-width:760px){.purpose-intro{grid-template-columns:1fr}}
